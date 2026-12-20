@@ -1,0 +1,36 @@
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Dependencias PHP / Composer
+/vendor/
+
+# Archivos temporales, logs y cachés
+*.log
+*.tmp
+*.temp
+/cache/
+/tmp/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editores e IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+
+# Archivos de respaldo
+*.bak
+*.old
+*~
+
+# Archivos generados
+.phpunit.cache/
+.phpunit.result.cache
+coverage/
